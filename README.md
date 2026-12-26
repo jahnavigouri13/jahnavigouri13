@@ -1,4 +1,4 @@
-## <h2 style="color:#D87093;">Hello, I'm Jahnavi! 👋</h2>
+## <h2 style="color:#D87093;">Hello, I'm Jahnavi Gouri! 👋</h2>
 
 I am a student with diverse interests spanning business, economics, technology, literature, creativity and beyond. I enjoy exploring new ideas, learning different skills and bringing curiosity and creativity into the things I work on.
 
