@@ -1,8 +1,8 @@
-## Hello, I'm Jahnavi Gouri!
+## <h2 style="color:#D87093;">Hello, I'm Jahnavi! 👋</h2>
 
 I am a student with diverse interests spanning business, economics, technology, literature, creativity and beyond. I enjoy exploring new ideas, learning different skills and bringing curiosity and creativity into the things I work on.
 
-Interests
+**Interests**
 
 - Business, Economics & Finance
 - Technology, Python & Data
@@ -11,11 +11,11 @@ Interests
 - Entrepreneurship & Innovation
 - Social Impact & Community Initiatives
 
-Currently
+**Currently**
 
 Learning Python, exploring new subjects and building small projects just for the fun of creating and learning something new.
 
-Find me elsewhere
+**Find me elsewhere**
 
 - 📖 [My Blog](https://love13reading.wordpress.com/)
 - 📸 [Instagram](https://www.instagram.com/jahnavigouri_?gwpx=NTJ0Z2xzMzZlbGNj)
