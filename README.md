@@ -2,7 +2,7 @@
 
 A student whose interests range widely covering business, economics, technology, literature, creativity and more. I like to explore new ideas, pick up different skills and apply curiosity and creativity to everything I work on.
 
-## 🧩 **Areas of Interest**
+## 🧩**Areas of Interest**
 
 - Business, Economics & Finance
 - Technology, Python & Data
