@@ -1,8 +1,8 @@
 ## <h2 style="color:#D87093;">Hello, I'm Jahnavi Gouri! 👋</h2>
 
-I am a student whose interests range widely covering business, economics, technology, literature, creativity and more. I like to explore new ideas, pick up different skills and apply curiosity and creativity to everything I work on.
+A student whose interests range widely covering business, economics, technology, literature, creativity and more. I like to explore new ideas, pick up different skills and apply curiosity and creativity to everything I work on.
 
-## 🧩 ** Areas of Interest**
+## 🧩 **Areas of Interest**
 
 - Business, Economics & Finance
 - Technology, Python & Data
@@ -12,7 +12,7 @@ I am a student whose interests range widely covering business, economics, techno
 - Social Impact & Community Initiatives
 - Artificial Intelligence & Emerging Technologies
 
-## 🌷**Currently Exploring**
+## 🌷**Currently**
 
 I'm learning Python, exploring new subjects and building small projects simply for the enjoyment of creating and learning something new.
 
