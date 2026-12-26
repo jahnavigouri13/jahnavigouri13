@@ -1,6 +1,6 @@
 ## <h2 style="color:#D87093;">Hello, I'm Jahnavi Gouri! 👋</h2>
 
-I am a student whose interests range widely covering business, economics, technology, literature, creativity and more. I like to explore new ideas, pick up different skills, and apply curiosity and creativity to everything I work on.
+I am a student whose interests range widely covering business, economics, technology, literature, creativity and more. I like to explore new ideas, pick up different skills and apply curiosity and creativity to everything I work on.
 
 **Interests**
 
@@ -10,6 +10,7 @@ I am a student whose interests range widely covering business, economics, techno
 - Literature, Writing & Creativity
 - Entrepreneurship & Innovation
 - Social Impact & Community Initiatives
+- Artificial Intelligence & Emerging Technologies
 
 **Currently**
 
