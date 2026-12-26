@@ -2,7 +2,7 @@
 
 I am a student whose interests range widely covering business, economics, technology, literature, creativity and more. I like to explore new ideas, pick up different skills and apply curiosity and creativity to everything I work on.
 
-## **Interests**
+## 🧩 ** Areas of Interest**
 
 - Business, Economics & Finance
 - Technology, Python & Data
@@ -12,11 +12,11 @@ I am a student whose interests range widely covering business, economics, techno
 - Social Impact & Community Initiatives
 - Artificial Intelligence & Emerging Technologies
 
-## **Currently**
+## 🌷**Currently Exploring**
 
 I'm learning Python, exploring new subjects and building small projects simply for the enjoyment of creating and learning something new.
 
-## **Find me elsewhere**
+## 🌐**Find me elsewhere**
 
 - 📖 [My Blog](https://love13reading.wordpress.com/)
 - 📸 [Instagram](https://www.instagram.com/jahnavigouri_?gwpx=NTJ0Z2xzMzZlbGNj)
